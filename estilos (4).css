@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f5f5; font-family: "Open Sans", Arial, Helvetica, sans-serif; color: #555; font-size: 15px; line-height: 1.6; }
+.contenedor { max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+.ruta { background: #fff; padding: 8px 16px; font-size: 14px; color: #999; margin-bottom: 20px; }
+.ruta a { color: #2a7ab0; text-decoration: none; }
+.pagina { background: #fff; padding: 26px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.titulo-pagina { display: flex; align-items: center; gap: 12px; color: #a6002c; font-size: 20px; font-weight: 600; margin: 0 0 18px; }
+.titulo-pagina .icono { width: 72px; height: 72px; border-radius: 50%; background: #f7e3e8; display: flex; align-items: center; justify-content: center; font-size: 34px; }
+.intro { margin-bottom: 26px; }
+.columnas { display: flex; gap: 26px; align-items: flex-start; }
+.indice { flex: 0 0 210px; position: sticky; top: 16px; }
+.indice p { text-transform: uppercase; font-size: 12px; letter-spacing: 1px; color: #999; margin: 0 0 8px; }
+.indice ol { margin: 0; padding-left: 20px; }
+.indice li { margin-bottom: 10px; line-height: 1.4; }
+.indice a { color: #666; text-decoration: none; }
+.indice a:hover { color: #a6002c; }
+.secciones { flex: 1; min-width: 0; }
+.seccion { background: #fff; border: 1px solid #eee; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 18px 20px; margin-bottom: 22px; scroll-margin-top: 16px; }
+.seccion h2 { color: #a6002c; font-size: 15px; font-weight: 600; margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+.seccion p { margin: 6px 0; }
+.doc a { color: #555; text-decoration: none; }
+.doc a:hover { text-decoration: underline; }
+.doc a.etiqueta { color: #a6002c; font-size: 12px; font-weight: 700; margin-left: 4px; }
+.fecha { color: #999; font-size: 13px; margin: 0 0 10px 12px !important; }
+.arriba { position: fixed; right: 24px; bottom: 24px; width: 42px; height: 42px; border-radius: 50%; background: #a6002c; color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 18px; opacity: .85; }
+@media (max-width: 760px) { .columnas { flex-direction: column; } .indice { position: static; flex: none; } }
